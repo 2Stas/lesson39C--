@@ -1,0 +1,8 @@
+﻿  EventDemo.cpp
+  Main.cpp
+C:\Users\najdy\Desktop\IT STEP\C++\lesson39\lesson39\Main.cpp(13,18): warning C4551: function call missing argument list
+C:\Users\najdy\Desktop\IT STEP\C++\lesson39\lesson39\Main.cpp(14,18): warning C4551: function call missing argument list
+  Generating Code...
+  AssemblyInfo.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+LINK : warning LNK4067: ambiguous entry point; selected 'mainCRTStartup'
+  lesson39.vcxproj -> C:\Users\najdy\Desktop\IT STEP\C++\lesson39\x64\Debug\lesson39.exe

@@ -1,0 +1,3 @@
+C:\Users\najdy\Desktop\IT STEP\C++\lesson39\lesson39\x64\Debug\lesson39.vcxproj.AssemblyReference.cache
+C:\Users\najdy\Desktop\IT STEP\C++\lesson39\lesson39\x64\Debug\lesson39.EventDemo.resources
+C:\Users\najdy\Desktop\IT STEP\C++\lesson39\lesson39\x64\Debug\lesson39.vcxproj.GenerateResource.cache
